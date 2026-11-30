@@ -1,57 +1,55 @@
-<div align="center">STROVEN
-
-"Full Stack Developer"
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A970FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Building+Modern+Web+Experiences;Turning+Ideas+Into+Reality;Always+Learning+New+Things" alt="Typing SVG" /><p>
-  <img src="https://img.shields.io/badge/Developer-STROVEN-9B59FF?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Focus-Full%20Stack-8A2BE2?style=for-the-badge" />
-</p></div>---
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:4C1D95,50:7C3AED,100:C084FC&text=STROVEN&fontSize=68&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descAlignY=58&descSize=18&animation=fadeIn" width="100%" /><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=B983FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Building+Digital+Experiences;Code.+Create.+Innovate.;Turning+Ideas+Into+Reality." /><br/><img src="https://img.shields.io/badge/DEVELOPER-STROVEN-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/FOCUS-FULL%20STACK-9333EA?style=for-the-badge" /></div>---
 
 👨‍💻 About Me
 
-Hey! I'm STROVEN, a passionate Full Stack Developer who loves building modern, responsive and user-friendly applications.
+Hey! I'm STROVEN, a passionate Full Stack Developer who loves building modern, responsive and user-friendly digital experiences.
 
-- 🚀 Passionate about web development
-- 💻 Love building creative digital experiences
+- 💜 Passionate about Full Stack Development
+- 🚀 Building modern web applications
 - 🎨 Interested in clean UI/UX design
-- 🌱 Always learning and exploring new technologies
-- ⚡ Turning ideas into real-world projects
+- ⚡ Exploring new technologies
+- 🌱 Always learning and improving
 
 ---
 
-🛠️ Tech Stack & Skills
+⭐ Featured Skills
 
-<div align="center">Frontend
+<div align="center">🎨 Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap" />Backend
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap&theme=dark" />⚙️ Backend Development
 
-<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express" />Database & Tools
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express&theme=dark" />🗄️ Database & Tools
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,git,github,vscode" /></div>---
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,git,github,vscode&theme=dark" /></div>---
 
-🚀 Featured Projects
+💎 What I Focus On
 
-<div align="center"><a href="https://github.com/YOUR_USERNAME/YOUR_PROJECT_1">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_1&theme=midnight-purple&hide_border=true" />
-</a><a href="https://github.com/YOUR_USERNAME/YOUR_PROJECT_2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_2&theme=midnight-purple&hide_border=true" />
-</a></div>---
+<div align="center">Area| Focus
+🎨| Modern UI/UX Design
+💻| Full Stack Development
+⚙️| Backend & API Development
+🗄️| Database Management
+🚀| Web Application Development
+
+</div>---
 
 🌐 Connect With Me
 
-<div align="center"><a href="https://github.com/YOUR_USERNAME">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://instagram.com/YOUR_INSTAGRAM">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-<a href="mailto:YOUR_EMAIL">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a></div>---
+<div align="center"><a href="https://t.me/stroven303">
+<img src="https://img.shields.io/badge/TELEGRAM-Connect%20With%20Me-229ED9?style=for-the-badge&logo=telegram&logoColor=white" />
+</a><a href="mailto:devxraj90x@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a><br/><br/>
+
+📧 Email: devxraj90x@gmail.com
+
+✈️ Telegram: "@stroven303" (https://t.me/stroven303)
+
+</div>---
 
 <div align="center">💜 Thanks for visiting my profile!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=120&section=footer" width="100%" /></div>
+Code • Create • Innovate
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,50:7C3AED,100:C084FC&height=130&section=footer" width="100%" /></div>
