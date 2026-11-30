@@ -1,55 +1,61 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:4C1D95,50:7C3AED,100:C084FC&text=STROVEN&fontSize=68&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descAlignY=58&descSize=18&animation=fadeIn" width="100%" /><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=B983FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Building+Digital+Experiences;Code.+Create.+Innovate.;Turning+Ideas+Into+Reality." /><br/><img src="https://img.shields.io/badge/DEVELOPER-STROVEN-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/FOCUS-FULL%20STACK-9333EA?style=for-the-badge" /></div>---
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:2E1065,35:6D28D9,70:A855F7,100:D8B4FE&text=STROVEN&fontSize=75&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descSize=19&descAlignY=59&animation=fadeIn" width="100%" /><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=900&color=C084FC&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Frontend+%2B+Backend+Developer;Building+Modern+Web+Experiences;Code+%E2%80%A2+Create+%E2%80%A2+Innovate" /><br/><img src="https://img.shields.io/badge/PROFILE-STROVEN-7C3AED?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/ROLE-FULL%20STACK-A855F7?style=for-the-badge&logo=codeigniter&logoColor=white" /><br/><br/>
+
+<a href="https://t.me/stroven303">
+<img src="https://img.shields.io/badge/Telegram-Connect-8B5CF6?style=flat-square&logo=telegram&logoColor=white" />
+</a>
+<a href="mailto:devxraj90x@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-A855F7?style=flat-square&logo=gmail&logoColor=white" />
+</a></div>---
 
 👨‍💻 About Me
 
-Hey! I'm STROVEN, a passionate Full Stack Developer who loves building modern, responsive and user-friendly digital experiences.
+Hello! I'm STROVEN — a passionate Full Stack Developer who loves transforming ideas into modern digital experiences.
+
+I enjoy creating beautiful interfaces, developing powerful backend systems and building responsive web applications with clean and efficient code.
 
 - 💜 Passionate about Full Stack Development
-- 🚀 Building modern web applications
-- 🎨 Interested in clean UI/UX design
-- ⚡ Exploring new technologies
-- 🌱 Always learning and improving
+- 🚀 Building modern and responsive applications
+- 🎨 Focused on clean UI/UX and creative design
+- ⚡ Interested in backend systems and database management
+- 🌱 Constantly learning and exploring new technologies
 
 ---
 
-⭐ Featured Skills
+🛠️ Technologies & Skills
 
 <div align="center">🎨 Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap&theme=dark" />⚙️ Backend Development
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap&theme=dark" />
+</p>⚙️ Backend Development
 
-<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express&theme=dark" />🗄️ Database & Tools
+<p>
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express&theme=dark" />
+</p>🗄️ Database & Tools
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,git,github,vscode&theme=dark" /></div>---
-
-💎 What I Focus On
-
-<div align="center">Area| Focus
-🎨| Modern UI/UX Design
-💻| Full Stack Development
-⚙️| Backend & API Development
-🗄️| Database Management
-🚀| Web Application Development
-
-</div>---
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,git,github,vscode&theme=dark" />
+</p></div>---
 
 🌐 Connect With Me
 
 <div align="center"><a href="https://t.me/stroven303">
-<img src="https://img.shields.io/badge/TELEGRAM-Connect%20With%20Me-229ED9?style=for-the-badge&logo=telegram&logoColor=white" />
-</a><a href="mailto:devxraj90x@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/TELEGRAM-@STROVEN303-229ED9?style=for-the-badge&logo=telegram&logoColor=white" />
 </a><br/><br/>
 
-📧 Email: devxraj90x@gmail.com
+<a href="mailto:devxraj90x@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-GET%20IN%20TOUCH-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a><br/><br/>
 
-✈️ Telegram: "@stroven303" (https://t.me/stroven303)
+📧 devxraj90x@gmail.com
+
+✈️ t.me/stroven303
 
 </div>---
 
-<div align="center">💜 Thanks for visiting my profile!
+<div align="center">💜 Thanks for Visiting My Profile
 
-Code • Create • Innovate
+BUILD • CREATE • INNOVATE
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,50:7C3AED,100:C084FC&height=130&section=footer" width="100%" /></div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E1065,35:6D28D9,70:A855F7,100:D8B4FE&height=150&section=footer" width="100%" /></div>
